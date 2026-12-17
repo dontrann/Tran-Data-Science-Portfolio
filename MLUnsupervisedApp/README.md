@@ -10,7 +10,7 @@ The app builds on my earlier supervised learning project by focusing on discover
 
 ## 2. Live App
 
-**Streamlit app:** `REPLACE_WITH_FINAL_STREAMLIT_URL`
+**Streamlit app:** `https://tran-data-science-portfolio-h5ylaxdgcqjvqd9fj5vf8q.streamlit.app`
 
 ## 3. How to Run Locally
 
