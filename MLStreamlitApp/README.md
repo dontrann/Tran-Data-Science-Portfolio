@@ -1,45 +1,38 @@
-# Interactive Machine Learning Explorer
+# Interactive Supervised Machine Learning Explorer
 
 ## 1. Project Overview
 
-This project is an interactive machine learning application built with Python and Streamlit.
+This interactive Streamlit application trains supervised decision tree models. Users can upload a CSV or choose an included Iris sample, select a target column, choose classification or regression, and adjust the model's settings.
 
-Users can:
+This project demonstrates preprocessing, model training, train/test splitting, evaluation and visualization using scikit-learn.
 
-- Upload their own CSV dataset or use the Iris dataset from OpenML.
-- Select a target column to predict.
-- Choose between classification and regression.
-- Train a supervised machine learning model.
-- Adjust model hyperparameters.
-- View performance metrics and visualizations.
+**Data source:** [Iris — OpenML dataset 61](https://www.openml.org/d/61), included as [data/iris_openml.csv](data/iris_openml.csv).
 
 ## 2. Live App
 
-**Streamlit App:** https://tran-data-science-portfolio-af9wyjpd5sg2ngj4gypecp.streamlit.app
+[Launch the Supervised Machine Learning Explorer](https://tran-data-science-portfolio-af9wyjpd5sg2ngj4gypecp.streamlit.app)
 
-### 3. How to Run Locally
+## 3. How to Run Locally
 
-**Step 1:** Download or clone the GitHub repository.
+1. Clone or download [my portfolio repository](https://github.com/dontrann/Tran-Data-Science-Portfolio).
+2. Open the main repository folder in VS Code and open its terminal.
+3. Install the dependencies:
 
-**Step 2:** Open the downloaded repository folder in VS Code.
+   ```bash
+   python -m pip install -r MLStreamlitApp/requirements.txt
+   ```
 
-**Step 3:** Open the terminal and install the required libraries:
+4. Start the app:
 
-```bash
-python -m pip install -r MLStreamlitApp/requirements.txt
-```
+   ```bash
+   python -m streamlit run MLStreamlitApp/app.py
+   ```
 
-**Step 4:** Run the application:
-
-```bash
-python -m streamlit run MLStreamlitApp/app.py
-```
-
-**Step 5:** Open `http://localhost:8501` in your browser.
+5. Open http://localhost:8501 in your browser and configure the model.
 
 ## 4. Required Libraries
 
-The following libraries are listed in `requirements.txt`:
+The dependencies in [requirements.txt](requirements.txt) are:
 
 | Library | Version |
 |---|---|
@@ -49,25 +42,17 @@ The following libraries are listed in `requirements.txt`:
 | scikit-learn | >=1.3, <2.0 |
 | Matplotlib | >=3.7, <4.0 |
 
-## 5. Machine Learning Models and Hyperparameters
+## 5. Methods and Interactive Settings
 
-The application uses two supervised machine learning models:
+| Model | Purpose | Outputs |
+|---|---|---|
+| Decision Tree Classifier | Predict categories | Accuracy, weighted F1, confusion matrix |
+| Decision Tree Regressor | Predict numeric values | MAE, R², residual plot |
 
-- **Decision Tree Classifier:** Predicts categories and displays accuracy, weighted F1 score, and a confusion matrix.
-- **Decision Tree Regressor:** Predicts numerical values and displays mean absolute error (MAE), R² score, and a residual plot.
-
-Users can adjust the following settings using Streamlit sliders:
-
-| Setting | Description |
-|---|---|
-| Maximum Tree Depth | Controls how deep the decision tree can grow. |
-| Minimum Samples per Leaf | Sets the minimum number of samples in each leaf. |
-| Test Set Percentage | Controls how much data is used for testing. |
-
-The model automatically retrains and updates its results whenever a setting changes.
+Users can adjust the maximum tree depth, minimum samples per leaf, and test-set percentage. The model automatically retrains after changes. The preprocessing pipeline imputes missing values and one-hot encodes categorical features, and evaluation uses held-out test rows.
 
 ## 6. References
 
-1. [Streamlit Documentation](https://docs.streamlit.io/get-started) - Guide to building and running Streamlit applications.
-2. [Scikit-learn Decision Trees](https://scikit-learn.org/stable/modules/tree.html) - Documentation for Decision Tree models and hyperparameters.
-3. [OpenML Iris Dataset](https://www.openml.org/d/61) - Source of the sample dataset.
+- [Streamlit Documentation](https://docs.streamlit.io/get-started)
+- [Scikit-learn: Decision Trees](https://scikit-learn.org/stable/modules/tree.html)
+- [OpenML Iris Dataset](https://www.openml.org/d/61)
