@@ -15,7 +15,7 @@ I am a University of Notre Dame student majoring in Global Affairs with minors i
 
 The final project builds on the data filtering, preprocessing, visualization, and supervised machine learning skills demonstrated in earlier projects. Instead of predicting a target, the unsupervised app discovers structure within selected features, evaluates cluster separation, and uses PCA to reduce dimensionality.
 
-[Explore the final project](MLUnsupervisedApp/) · Live app: `REPLACE_WITH_FINAL_STREAMLIT_URL`
+[Explore the final project](MLUnsupervisedApp/) | [Launch the live Streamlit app](https://tran-data-science-portfolio-h5ylaxdgcqjvqd9fj5vf8q.streamlit.app/)
 
 ## Technical Skills
 
