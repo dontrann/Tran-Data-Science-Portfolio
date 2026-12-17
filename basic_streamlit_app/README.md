@@ -10,7 +10,7 @@ This project demonstrates my foundational Python, pandas, data exploration, and 
 
 ## 2. Live App
 
-No public deployment link is listed in the previous project README. If an app is deployed, add its actual link here.
+**Streamlit App:** [Launch the World Happiness Report Explorer](https://tran-data-science-portfolio-wab9mvpqdfjerykfdtsdsj.streamlit.app)
 
 ## 3. How to Run Locally
 
